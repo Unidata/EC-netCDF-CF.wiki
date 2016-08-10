@@ -22,10 +22,10 @@ The EC netCDF-CF project aims to enhance netCDF-CF and increase its use in the g
 * CF-Radial (Radar data)
 * Hierarchy for Data
 * CF DSG for CF-2
-** Discussion: 
+  * Discussion: 
 * Dataset Aggregations
 * Representing Simple Geometries in CF
-** Discussion: [GitHub repo](https://github.com/bekozi/netCDF-CF-simple-geometry) for discussion, document development, example data, and code
+  * Discussion: [GitHub repo](https://github.com/bekozi/netCDF-CF-simple-geometry) for discussion, document development, example data, and code
 * CF and Unstructured Grids (UGrid, SGrid, etc)
 * ISO 19115 Metadata and netCDF-CF
 
