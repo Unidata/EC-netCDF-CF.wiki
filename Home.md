@@ -1,0 +1,34 @@
+# EarthCube Advancing netCDF-CF for the Geoscience Community Project
+
+The EC netCDF-CF project aims to enhance netCDF-CF and increase its use in the geoscience community. To this end, the project team will organize community workshops focused on developing, refining, and reviewing enhancements to the standard.
+
+## EC netCDF-CF hosted Community Workshops
+
+### First Workshop: 24-26 May 2016 in Boulder, CO
+
+* Workshop [page](http://www.unidata.ucar.edu/events/2016CFWorkshop/)
+* [[2016 Advancing netCDF-CF Workshop Report]]
+
+### Second Workshop: Planned sometime third quarter of 2017
+
+## Ongoing Efforts to Develop Extensions to Propose to the CF Community
+
+### Current Efforts
+
+* CF Standard Names
+* Harmonizing OGC CRS and CF grid mapping
+* Linked Data and netCDF-CF
+* Satellite Swath Data
+* CF-Radial (Radar data)
+* Hierarchy for Data
+* CF DSG for CF-2
+** Discussion: 
+* Dataset Aggregations
+* Representing Simple Geometries in CF
+** Discussion: [GitHub repo](https://github.com/bekozi/netCDF-CF-simple-geometry) for discussion, document development, example data, and code
+* CF and Unstructured Grids (UGrid, SGrid, etc)
+* ISO 19115 Metadata and netCDF-CF
+
+***
+The EC netCDF-CF project is funded by the US NSF as part of the NSF EarthCube program
+***
