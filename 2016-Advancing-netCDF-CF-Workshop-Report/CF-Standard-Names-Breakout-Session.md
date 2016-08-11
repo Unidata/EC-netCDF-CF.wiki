@@ -1,6 +1,6 @@
-= CF Standard Names Breakout Session
+# CF Standard Names Breakout Session
 
-== Attending
+## Attending
 
 * Ethan Davis, UCAR Unidata
 * Mike Dixon, NCAR EOL
@@ -13,10 +13,10 @@
 * Bert Jagers, Deltares
 * Maarten Sneep, KNMI
 
-== Discussion
+## Discussion
 
-== Use Cases
+## Use Cases
 
-== Example/Sample Datasets: CDLs
+## Example/Sample Datasets: CDLs
 
-== Next Steps
+## Next Steps
