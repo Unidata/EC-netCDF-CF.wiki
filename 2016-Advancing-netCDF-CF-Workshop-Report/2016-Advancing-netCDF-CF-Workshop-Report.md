@@ -10,7 +10,7 @@ netCDF (netCDF-CF).
 * [[Background]]
 * [[Plenary Discussion]]
 * [[Breakout Sessions]]
-  * [CF Standard Names Breakout Session](CF-Standard-Names-Breakout-Session.adoc)
+  * [CF Standard Names Breakout Session](CF-Standard-Names-Breakout-Session)
   * [[Harmonizing OGC CRS and CF grid mapping Breakout Session]]
   * [[Linked Data and netCDF-CF Breakout Session]]
   * [[Satellite Swath Data Breakout Session]]
