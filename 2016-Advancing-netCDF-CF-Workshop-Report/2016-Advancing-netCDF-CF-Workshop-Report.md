@@ -2,7 +2,7 @@
 
 ## Abstract
 
-This workshop focused on discussing current and future efforts and
+This workshop focused on discussion of current and future efforts and
 directions for the Climate and Forecast (CF) metadata conventions for
 netCDF (netCDF-CF).
 
@@ -10,7 +10,7 @@ netCDF (netCDF-CF).
 * [[Background]]
 * [[Plenary Discussion]]
 * [[Breakout Sessions]]
-  * [[CF Standard Names Breakout Session]]
+  * [CF Standard Names Breakout Session](CF-Standard-Names-Breakout-Session.adoc)
   * [[Harmonizing OGC CRS and CF grid mapping Breakout Session]]
   * [[Linked Data and netCDF-CF Breakout Session]]
   * [[Satellite Swath Data Breakout Session]]
