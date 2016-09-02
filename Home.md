@@ -22,7 +22,7 @@ The EC netCDF-CF project aims to enhance netCDF-CF and increase its use in the g
 * CF-Radial (Radar data)
 * Hierarchy for Data
 * CF DSG for CF-2
-  * Discussion: [Github repo](https://github.com/diwg/cf2) for discussion, document
+  * Discussion: [Github repo](https://github.com/diwg/cf2) for discussion, document development, example data and code
 * Dataset Aggregations
 * Representing Simple Geometries in CF
   * Discussion: [GitHub repo](https://github.com/bekozi/netCDF-CF-simple-geometry) for discussion, document development, example data, and code
