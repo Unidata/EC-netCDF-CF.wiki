@@ -13,14 +13,16 @@
 * Bert Jagers, Deltares
 * Maarten Sneep, KNMI
 
+## Introduction
+
+* Presentation: [Google Slides]()
+
 ## Discussion
+
+* Raw meeting notes: [Google Doc](https://docs.google.com/document/d/1s3xMi7qwPDWrTb2_BNqqokrVlTf_3-a3ZJcsbCvqy4o/edit)
 
 ## Use Cases
 
 ## Example/Sample Datasets: CDLs
 
 ## Next Steps
-
-## Notes from Workshop
-
-Raw Notes ([Google Doc](https://docs.google.com/document/d/1s3xMi7qwPDWrTb2_BNqqokrVlTf_3-a3ZJcsbCvqy4o/edit))
