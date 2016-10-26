@@ -1,12 +1,12 @@
 # Introduction
 
 Recent years have seen growth in both the use of netCDF-CF for storing
-geoscience data and the netCDF enahnced data model. However, as a community
+geoscience data and the netCDF enhanced data model. However, as a community
 process, the CF conventions have struggled to keep up with the demand for
 standardizing new features.
  
 The EarthCube Advancing netCDF-CF project was funded by the US National Science
-Foundation's EarthCube program to help grow and engage the CF community in
+Foundation's EarthCube program to help engage and grow the CF community in
 ongoing and future efforts to extend the CF conventions. The project will engage
 and collaborate with other standards groups (such as the OGC, ESIP, RDA, and
 NASA ESDS) with a goal of increasing the range of geoscience domains using
@@ -43,7 +43,8 @@ efforts.
 ## Structure of the Workshop
 
 * Plenary Session: Background, Overview, and Expectations
-* Plenary Session: Discussion of CF Governance, Process, and Collaborations
 * Plenary Session: Discussion of Planned and Possible Draft CF Extensions 
+* Plenary Session: Discussion of CF Governance, Process, and Collaborations
+* Breakout Sessions
 * Plenary Session: Report Out and Next Steps
 
