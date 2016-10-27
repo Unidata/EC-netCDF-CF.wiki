@@ -35,4 +35,4 @@ of the various CF extension efforts.
   * [ISO 19115 Metadata and netCDF CF Breakout Session](ISO-19115-Metadata-and-netCDF-CF-Breakout-Session)
 * [Next Steps](Next-Steps)
 
-* References
+* [References](References)

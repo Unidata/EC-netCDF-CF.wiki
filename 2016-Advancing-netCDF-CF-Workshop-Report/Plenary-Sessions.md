@@ -76,7 +76,7 @@ variables and attributes in any way.
 
 ### Represent Hierarchical Metadata in netCDF, e.g. ISO 19115
 
-### Other Discussion Topics
+### Other CF Extension Discussion Topics
 
 * Representing the Uncertainty of Data
 * Retrieval and fit quality parameters (chi^2, covariance matrices, …)
@@ -88,11 +88,42 @@ variables and attributes in any way.
 
 ## Discussion of CF Governance, Process, and Collaborations
 
-A number of CF General Principles have been laid out in the CF Governance
+CF process has traditionally been slow and considered. While a well considered
+convention is a plus, the slow pace can be disheartening. Part of the reason
+for the slow speed is that CF is developed almost exclusively by community
+volunteer efforts. Another reason is that the process for change and evolution
+is not streamlined. 
 
+CF's requirement that no development start for a particular capability until
+a strong community need presents itself means that time is not wasted on
+unneeded capabilities. On the other hand, it can lead to a less consistent
+result.
+                                           
+Funding and the sustaining of CF
+                                           
+Reference implementations:
 
-  
-The CF Governance process was discussed. links to CF gov docs
+* C, Python, Java
+* Both for writing and for reading/using CF compliant data        
+                                    
+Can CF Process take advantage of GitHub community development infrastructure?
+ 
+Compliance testing
+                                    
+How differentiate CF 1.x and CF 2.x                                    
+
+A number of questions came up during this discussion:
+
+* What is the scope of CF?
+  * How does CF allow for non-CF conventions?
+  * When, if ever, should it incorporate non-CF conventions?
+  * Should CF be modular and allow for profiles (like OGC) outside of a
+    core convention? (Optional means not as interoperable.)
+* How should CF collaborate with OGC and other standards and community
+  groups (RDA, ESIP, etc.)?
+  * OGC netCDF SWG, OGC Coverages DWG, OGC CRS DWG, OGC Temporal DWG, and
+    OGC MetOcean DWG
+  * OGC Standards Incubator, OGC Interoperability Experiments, and OGC Testbeds
 
 ## Reports from Breakout Sessions
 
