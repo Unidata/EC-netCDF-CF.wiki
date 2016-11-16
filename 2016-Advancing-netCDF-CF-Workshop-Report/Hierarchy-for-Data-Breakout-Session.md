@@ -21,7 +21,7 @@ hierarchy features in CF2, at least initially, as simple as possible
 so as not to be too onerous for software development. How best to
 represent paths in a hierarchical datasets led to discussion of the
 relative merits of full versus relative paths. Additional software
-features (such as HDF object references) that might facilitate this
+features (such as HDF5 object references) that might facilitate this
 were also discussed. Both the Group Hierarchies and DSG working groups
 agreed that time-height (or depth) trajectories of multiple sensors,
 such as those embodied in ARGO float datasets, form an appropriate
