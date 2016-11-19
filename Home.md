@@ -18,6 +18,9 @@ The EC netCDF-CF project aims to enhance netCDF-CF and increase its use in the g
 * CF Standard Names
 * Harmonizing OGC CRS and CF grid mapping
 * Linked Data and netCDF-CF
+  * [Landing page](http://tinyurl.com/netcdf-ld)
+  * Discussion at [Github repo](https://github.com/binary-array-ld/netcdf-ld), document development, example data 
+  and [BALD Github repo for code](https://github.com/binary-array-ld/bald)
 * Satellite Swath Data
 * CF-Radial (Radar data)
 * Hierarchy for Data
