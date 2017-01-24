@@ -16,7 +16,7 @@
 
 ## Introduction
 
-Aleksandar Jelenak opened the session with an overview of the current situation ([Google Slides](https://docs.google.com/presentation/d/1wTRyJ7tj1konwy-bVev79bOA-UTkjCWsTp2GGIbvGmQ/edit)). Although satellite swath data had been available in netCDF files for years, claiming various levels of CF convention compliance, there is no standard CF encoding for such data. Even the CF satellite mailing list took up discussing this issue several times in the past but with no definitive conclusion.
+Aleksandar Jelenak opened the session with an overview of the current situation ([Google Slides](https://docs.google.com/presentation/d/1wTRyJ7tj1konwy-bVev79bOA-UTkjCWsTp2GGIbvGmQ/edit)). Although satellite swath data had been available in netCDF files for years, claiming various levels of CF convention compliance, there is no standard CF encoding for such data. Even the CF satellite mailing list took up discussing this issue several times in the past with no definitive conclusion.
 
 ## Discussion
 
@@ -30,7 +30,6 @@ Key issues raised during the session:
 * Support reduced (sampled) coordinates? This will require interpolation to full resolution for each field-of-view (FOV).
 * Support non-linear scaling? Polynomial formulas for computing wavelengths?
 * Enforce using a single variable in the file for radiance data, or allow splitting by channels, or group of channels? Perhaps the decision to split should be dependent on other constraints, i.e. file size.
-t))
 
 ## Use Cases
 
