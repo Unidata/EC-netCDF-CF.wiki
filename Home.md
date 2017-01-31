@@ -24,6 +24,7 @@ The EC netCDF-CF project aims to enhance netCDF-CF and increase its use in the g
 * Satellite Swath Data
 * CF-Radial (Radar data)
 * Hierarchy for Data
+[Draft Extension for Groups](https://docs.google.com/document/d/1FbgQHuntXAuMOn4ndepZ-fM4v2aN3XB5Aiy3O1U4mhs/edit)
 * CF DSG for CF-2
   * Discussion: [Github repo](https://github.com/diwg/cf2) for discussion, document development, example data and code
 * Dataset Aggregations
