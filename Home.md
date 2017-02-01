@@ -23,6 +23,9 @@ The EC netCDF-CF project aims to enhance netCDF-CF and increase its use in the g
   and [BALD Github repo for code](https://github.com/binary-array-ld/bald)
 * Satellite Swath Data
 * CF-Radial (Radar data)
+  * [Go to:](https://github.com/NCAR/CfRadial)
+  * [Google group for development:] (https://groups.google.com/a/ucar.edu/forum/#!forum/cfradial-devel) 
+  * [Google group for users:] (https://groups.google.com/a/ucar.edu/forum/#!forum/cfradial-users) 
 * Hierarchy for Data
 [Draft Extension for Groups](https://docs.google.com/document/d/1FbgQHuntXAuMOn4ndepZ-fM4v2aN3XB5Aiy3O1U4mhs/edit)
 * CF DSG for CF-2
